@@ -1094,6 +1094,7 @@ button.file-compare-head { cursor: pointer; }
 }
 
 html, body, #root { margin: 0; min-height: 100%; background: var(--c-paper); }
+html { overflow-x: clip; }
 body { color: var(--c-ink); }
 
 /* The page is the site: no card padding, no card column. */
@@ -1420,7 +1421,7 @@ body { color: var(--c-ink); }
 
 .c-body { margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: var(--c-ink-2); max-width: 44ch; }
 
-.c-bleed { margin: clamp(32px, 5vw, 64px) calc(-1 * var(--c-pad)) 0; }
+.c-bleed { margin: clamp(32px, 5vw, 64px) 0 0; }
 .c-bleed img { display: block; width: 100%; height: auto; }
 .c-bleed figcaption { padding: 12px var(--c-pad) 0; font-size: 12px; line-height: 1.6; color: var(--c-ink-2); max-width: 78ch; }
 .c-bleed figcaption .c-frame-cap-label { display: block; margin: 0 0 4px; }
