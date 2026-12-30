@@ -1889,8 +1889,8 @@ body { color: var(--c-ink); }
 (function () {
   var form = document.querySelector('form.c-form');
   if (!form) { return; }
-  var KEY = '';
-  var ACTION = 'https://api.web3forms.com/submit';
+  var KEY = 'xnpvrnlq';
+  var ACTION = 'https://formspree.io/f/xnpvrnlq';
   var EMAIL = 'ola@colonia.earth';
   var input = form.querySelector('[name="email"]');
   var btn = form.querySelector('button[type="submit"]');
@@ -1914,10 +1914,8 @@ body { color: var(--c-ink); }
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify({
-        access_key: KEY,
         email: value,
-        subject: 'colonia lista de espera',
-        from_name: 'colonia.earth',
+        _subject: 'colonia lista de espera',
         canal: canal || 'direto',
         pagina: window.location.pathname
       })
