@@ -1094,6 +1094,7 @@ button.file-compare-head { cursor: pointer; }
 }
 
 html, body, #root { margin: 0; min-height: 100%; background: var(--c-paper); }
+html { overflow-x: clip; }
 body { color: var(--c-ink); }
 
 /* The page is the site: no card padding, no card column. */
@@ -1420,9 +1421,10 @@ body { color: var(--c-ink); }
 
 .c-body { margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: var(--c-ink-2); max-width: 44ch; }
 
-.c-bleed { margin: clamp(32px, 5vw, 64px) calc(-1 * var(--c-pad)) 0; }
+.c-bleed { margin: clamp(32px, 5vw, 64px) 0 0; }
 .c-bleed img { display: block; width: 100%; height: auto; }
 .c-bleed figcaption { padding: 12px var(--c-pad) 0; font-size: 12px; line-height: 1.6; color: var(--c-ink-2); max-width: 78ch; }
+.c-bleed figcaption .c-frame-cap-label { display: block; margin: 0 0 4px; }
 
 .c-cols-moradia { margin-top: clamp(32px, 5vw, 64px); align-items: center; }
 .c-moradia-img { display: block; width: 100%; height: auto; border-radius: 6px; }
@@ -1570,6 +1572,10 @@ body { color: var(--c-ink); }
 .c-btn-form:hover { background: var(--c-noite); }
 .c-form-note { margin: 0; max-width: 44ch; font-size: 11px; line-height: 1.6; color: var(--c-ink-2); }
 .c-form-ok { grid-column: 1 / -1; margin: 4px 0 0; font-size: 13px; color: var(--c-ink); }
+.c-form-list { grid-template-columns: minmax(0, 1fr); max-width: 460px; }
+.c-form-err { grid-column: 1 / -1; margin: 4px 0 0; font-size: 13px; line-height: 1.6; color: var(--c-ink); }
+.c-form-err a { text-decoration: underline; text-underline-offset: 3px; }
+.c-btn-form[disabled] { opacity: 0.5; cursor: default; }
 .c-inline-link { color: var(--c-ink); text-decoration: underline; text-underline-offset: 3px; }
 .c-footer-ig { color: var(--c-ink-2); font-size: 11px; letter-spacing: 0.04em; text-decoration: none; }
 .c-footer-ig:hover { color: var(--c-ink); }
@@ -1843,38 +1849,88 @@ body { color: var(--c-ink); }
     .c-veil .c-frame-img { height: clamp(520px, 86svh, 760px); }
     .c-veil-line { bottom: clamp(26px, 6vw, 44px); }
 }
-</style></head><body><main dir="auto" lang="pt-BR" class="file-card" data-width="fluid"><header class="c-bar"><a href="/" class="c-bar-brand"><img class="c-wordmark" src="../img/3554345aa9890db6.png" alt="colonia"/></a><nav class="c-bar-nav"><a href="/" aria-current="page">A ideia</a><a href="/espacos">Os espaços</a><a href="/os-dias">Os dias</a><a href="/familias-fundadoras" aria-current="page">Famílias fundadoras</a></nav><div class="c-bar-right"><a class="c-bar-ig" href="https://www.instagram.com/colonia.earth" target="_blank" rel="noreferrer" aria-label="Instagram da colonia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"></circle></svg></a><a href="/familias-fundadoras" class="c-bar-cta">Conversar</a></div></header><main><section class="c-pagehead"><p class="c-kicker">Famílias fundadoras</p><h1 class="c-pagehead-h1">Seis a dez famílias por temporada. A comunidade é a unidade, <span class="u-mark">não a turma</span>.</h1><p class="c-lead">A colonia procura famílias que já decidiram sair da capital, ou estão a dois ou três anos disso, que conseguem trabalhar de onde moram e que querem ser co-fundadoras da ideia, não clientes de um pacote.</p></section><section class="c-sec c-mora" style="padding-top:0"><ul class="c-list"><li>Cada família tem seu quarto e divide o resto: cozinha, ateliê, trilha, bichos, fogueira.</li><li>Os pais trabalham de onde estão. A barreira real não é o preço, é o emprego de quem fica em São Paulo.</li><li>A temporada é o teste antes de qualquer compromisso. Quem passa uma ou duas semanas e volta é candidato natural a família fundadora.</li><li>A criança nunca vai sozinha: a estadia é da família inteira, sempre.</li><li>As famílias fundadoras são as primeiras: fazem a primeira temporada e participam das decisões do começo.</li></ul></section><section class="c-sec c-roadmap" id="fases"><p class="c-kicker">As fases</p><h2 class="c-h2">Começa com uma ou duas semanas. O resto se decide com as famílias fundadoras.</h2><p class="c-lead">Cada fase só começa quando a anterior provou que havia gente querendo. Nada aqui tem data marcada, e nada aqui é uma escola aberta.</p><ol class="c-road"><li><span class="c-road-n">01</span><h3>A primeira temporada</h3><p>Uma ou duas semanas em terreno alugado, com um grupo pequeno de famílias. É o programa inteiro testado de verdade, sem obra e sem escola.</p></li><li><span class="c-road-n">02</span><h3>As famílias fundadoras</h3><p>As primeiras a entrar. Fazem a primeira temporada e participam das decisões do começo: o lugar, o tamanho da turma, o que vem depois.</p></li><li><span class="c-road-n">03</span><h3>A terra</h3><p>Com as famílias fundadoras, o terreno na Mantiqueira e a casa comum. Um lugar que é da colonia, não alugado.</p></li><li><span class="c-road-n">04</span><h3>O que vem depois</h3><p>Se fizer sentido e quando houver autorização, a escola. Por enquanto é hipótese, não promessa.</p></li></ol></section><section class="c-sec c-leads" id="conversar"><div class="c-leads-intro"><p class="c-kicker">Conversar</p><h2 class="c-h2">Se você tem filho pequeno e pensa em sair da capital, começa por uma conversa.</h2><p class="c-lead">Oito campos, dois minutos. A criança vem sempre com a família, e a estadia é de uma a duas semanas. Não é uma vaga nem uma lista de espera.</p><p class="c-note c-note-light">Prefere escrever do seu jeito? <a class="c-inline-link" href="mailto:ola@colonia.earth?subject=colonia&amp;body=Quantos%20filhos%2C%20e%20que%20idades%3F%0A%0ADe%20onde%20voc%C3%AA%20escreve%2C%20e%20quando%20pensaria%20em%20ir%3F">ola@colonia.earth</a>.</p></div><form class="c-form"><label class="c-field"><span>Nome</span><input name="nome" required="" autoComplete="name" value=""/></label><label class="c-field"><span>WhatsApp</span><input name="whatsapp" required="" inputMode="tel" autoComplete="tel" placeholder="+55 11 90000 0000" value=""/></label><label class="c-field"><span>Cidade</span><input name="cidade" required="" autoComplete="address-level2" value=""/></label><label class="c-field"><span>Filhos e idades</span><input name="filhos" required="" placeholder="ex.: 4 e 7 anos" value=""/></label><label class="c-field"><span>Uma ou duas semanas?</span><select name="semanas"><option value="" selected="">Ainda não sei</option><option value="Uma semana">Uma semana</option><option value="Duas semanas">Duas semanas</option></select></label><label class="c-field"><span>Quando você pensa nisso?</span><select name="quando"><option value="" selected="">Sem data</option><option value="Ainda em 2027">Ainda em 2027</option><option value="Em 2028">Em 2028</option><option value="Depois de 2028">Depois de 2028</option></select></label><label class="c-field c-field-wide"><span>Como chegou até a colonia? <em>(opcional)</em></span><input name="origem" placeholder="Instagram, um amigo, uma busca" value=""/></label><label class="c-field c-field-wide"><span>E-mail <em>(opcional, se preferir ser respondido por e-mail)</em></span><input name="email" type="email" autoComplete="email" value=""/></label><div class="c-form-foot"><button class="c-btn c-btn-form" type="submit">Enviar</button><p class="c-form-note">Abre o seu e-mail com tudo preenchido. Os dados ficam só com a colonia, para responder a esta conversa, e você pode pedir para apagar quando quiser.</p></div></form></section><section class="c-sec c-faq" id="perguntas"><p class="c-kicker">Perguntas</p><h2 class="c-h2">O que perguntam antes de escrever.</h2><dl class="c-qa"><div class="c-qa-item"><dt>Isto é uma escola?</dt><dd>Não, e não vai ser tão cedo: escola no Brasil precisa de autorização de funcionamento. A colonia começa como colônia de férias, de uma a duas semanas.</dd></div><div class="c-qa-item"><dt>Quando abre?</dt><dd>Não há data. A primeira temporada será em terreno alugado, com um grupo pequeno de famílias.</dd></div><div class="c-qa-item"><dt>Onde vai ser?</dt><dd>Na Mantiqueira, por volta de 900 metros, a duas ou três horas de São Paulo. O terreno ainda está sendo escolhido.</dd></div><div class="c-qa-item"><dt>As famílias vão morar lá?</dt><dd>Não por enquanto. Na temporada a família fica uma ou duas semanas, sempre junta. Morar no lugar é outra coisa, e não está no plano de agora.</dd></div><div class="c-qa-item"><dt>Quem são as famílias fundadoras?</dt><dd>As primeiras a entrar. Fazem a primeira temporada, participam das decisões do começo e ajudam a colonia a existir.</dd></div><div class="c-qa-item"><dt>Quanto custa?</dt><dd>Ainda não há preço, e nada está à venda. A temporada vem antes de qualquer número: é ela que mostra o custo real de operar.</dd></div><div class="c-qa-item"><dt>O que é o tutor de IA?</dt><dd>Duas horas por manhã, cada criança no próprio ponto, com um mentor humano para cada seis a oito. O tutor não entrega a resposta: pede tentativa, dá dica, e o mentor entra quando a dica não basta.</dd></div><div class="c-qa-item"><dt>Como eu entro?</dt><dd>Pelo formulário da página das famílias fundadoras, ou escrevendo para ola@colonia.earth. Conta quantos filhos, que idades e de onde você fala. Não é uma vaga nem uma lista de espera: é uma conversa.</dd></div><div class="c-qa-item"><dt>As imagens são o lugar de verdade?</dt><dd>Não. São ilustrações de conceito, não projeto de arquitetura. Nada foi construído.</dd></div></dl></section></main><footer class="c-footer"><div class="c-footer-left"><a class="c-footer-ig" href="https://www.instagram.com/colonia.earth" target="_blank" rel="noreferrer">@colonia.earth</a></div><span class="c-footer-note"></span><div class="c-footer-right"><span class="c-footer-human">Feito com ❤️ por humanos</span></div></footer></main>
+
+/* ---- Os dias: os seis tempos, os limites, as referências ---- */
+.c-como-ler { padding-top: 0; }
+.c-como-ler .c-note { margin-top: 0; }
+.c-tempos { padding-top: 0; }
+.c-tempo {
+    display: grid;
+    grid-template-columns: minmax(0, 0.4fr) minmax(0, 1fr);
+    gap: clamp(20px, 4vw, 64px);
+    border-top: 1px solid var(--c-hairline);
+    padding-top: 26px;
+    margin-top: clamp(28px, 4vw, 48px);
+}
+.c-tempo-h { margin: 0 0 6px; font-size: 13px; letter-spacing: 0.06em; color: var(--c-ink-2); }
+.c-tempo-t { margin: 0 0 10px; font-family: var(--c-display); font-weight: 500; font-size: clamp(20px, 2vw, 28px); line-height: 1.1; }
+.c-tempo-who { margin: 0; max-width: 26ch; font-size: 13px; line-height: 1.5; color: var(--c-ink-2); }
+.c-tempo-body p { margin: 0 0 14px; max-width: 60ch; font-size: 15px; line-height: 1.65; color: var(--c-ink-2); }
+.c-tempo-body .c-lead { margin-bottom: 20px; max-width: 54ch; font-size: clamp(16px, 1.25vw, 19px); color: var(--c-ink); }
+.c-lab { margin: 18px 0 4px; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--c-ink); }
+.c-src { margin: 16px 0 0; padding-top: 10px; max-width: 60ch; border-top: 1px solid var(--c-hairline); font-size: 12px; line-height: 1.55; color: var(--c-ink-2); }
+.c-src-lab { display: block; margin: 0 0 4px; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--c-ink); }
+
+.c-limits { margin: 28px 0 0; padding: 0; max-width: 74ch; list-style: none; }
+.c-limits li { padding: 14px 0; border-top: 1px solid var(--c-hairline); font-size: 15px; line-height: 1.6; color: var(--c-ink-2); }
+
+.c-refs { margin: 28px 0 0; padding: 0; max-width: 82ch; list-style: none; }
+.c-refs li { padding: 18px 0; border-top: 1px solid var(--c-hairline); }
+.c-ref-name { margin: 0 0 6px; max-width: 70ch; font-size: 15px; font-weight: 500; color: var(--c-ink); }
+.c-ref-line { margin: 0 0 4px; max-width: 78ch; font-size: 13px; line-height: 1.55; color: var(--c-ink-2); }
+.c-ref-lab { display: block; margin: 0 0 2px; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--c-ink); }
+.c-ref-link { display: inline-block; margin-top: 6px; font-size: 12px; color: var(--c-ink); border-bottom: 1px solid var(--c-hairline); word-break: break-all; }
+
+@media (max-width: 900px) {
+    .c-tempo { grid-template-columns: 1fr; gap: 12px; }
+}
+</style></head><body><main dir="auto" lang="pt-BR" class="file-card" data-width="fluid"><header class="c-bar"><a href="/" class="c-bar-brand"><img class="c-wordmark" src="../img/3554345aa9890db6.png" alt="colonia"/></a><nav class="c-bar-nav"><a href="/" aria-current="page">A ideia</a><a href="/espacos">Os espaços</a><a href="/os-dias">Os dias</a><a href="/familias-fundadoras" aria-current="page">Famílias fundadoras</a></nav><div class="c-bar-right"><a class="c-bar-ig" href="https://www.instagram.com/colonia.earth" target="_blank" rel="noreferrer" aria-label="Instagram da colonia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"></circle></svg></a><a href="/familias-fundadoras" class="c-bar-cta">Conversar</a></div></header><main><section class="c-pagehead"><p class="c-kicker">Famílias fundadoras</p><h1 class="c-pagehead-h1">Seis a dez famílias por temporada. A comunidade é a unidade, <span class="u-mark">não a turma</span>.</h1><p class="c-lead">A colonia procura famílias que já decidiram sair da capital, ou estão a dois ou três anos disso, que conseguem trabalhar de onde moram e que querem ser co-fundadoras da ideia, não clientes de um pacote. As crianças da primeira turma têm de 3 a 8 anos.</p></section><section class="c-sec c-mora" style="padding-top:0"><ul class="c-list"><li>Cada família tem seu quarto e divide o resto: cozinha, ateliê, trilha, bichos, fogueira.</li><li>Os pais trabalham de onde estão. A barreira real não é o preço, é o emprego de quem fica em São Paulo.</li><li>A temporada é o teste antes de qualquer compromisso. Quem passa uma ou duas semanas e volta é candidato natural a família fundadora.</li><li>A criança nunca vai sozinha: a estadia é da família inteira, sempre.</li><li>As famílias fundadoras são as primeiras: fazem a primeira temporada e participam das decisões do começo.</li></ul></section><section class="c-sec c-roadmap" id="fases"><p class="c-kicker">As fases</p><h2 class="c-h2">Começa com uma ou duas semanas. O resto se decide com as famílias fundadoras.</h2><p class="c-lead">Cada fase só começa quando a anterior provou que havia gente querendo. Nada aqui tem data marcada, e nada aqui é uma escola aberta.</p><ol class="c-road"><li><span class="c-road-n">01</span><h3>A primeira temporada</h3><p>Uma ou duas semanas em terreno alugado, com um grupo pequeno de famílias. É o programa inteiro testado de verdade, sem obra e sem escola.</p></li><li><span class="c-road-n">02</span><h3>As famílias fundadoras</h3><p>As primeiras a entrar. Fazem a primeira temporada e participam das decisões do começo: o lugar, o tamanho da turma, o que vem depois.</p></li><li><span class="c-road-n">03</span><h3>A terra</h3><p>Com as famílias fundadoras, o terreno e a casa comum. Um lugar que é da colonia, não alugado.</p></li><li><span class="c-road-n">04</span><h3>O que vem depois</h3><p>Se fizer sentido e quando houver autorização, a escola. Por enquanto é hipótese, não promessa.</p></li></ol></section><section class="c-sec c-leads" id="lista"><div class="c-leads-intro"><p class="c-kicker">Lista de espera</p><h2 class="c-h2">A primeira temporada ainda não tem data. Deixe o seu e-mail e a colonia escreve quando tiver.</h2><p class="c-lead">Um campo, uma linha. Só o e-mail: nada de WhatsApp, nada de telefone. A colonia usa esse endereço para avisar quando a primeira turma abrir, e para nada mais.</p><p class="c-note c-note-light">Prefere escrever do seu jeito? <a class="c-inline-link" href="mailto:ola@colonia.earth?subject=colonia&amp;body=Quantos%20filhos%2C%20e%20que%20idades%3F%0A%0ADe%20onde%20voc%C3%AA%20escreve%2C%20e%20quando%20pensaria%20em%20ir%3F">ola@colonia.earth</a>.</p></div><form class="c-form c-form-list"><label class="c-field c-field-wide"><span>E-mail</span><input name="email" type="email" required="" autoComplete="email" placeholder="voce@email.com" value=""/></label><div class="c-form-foot"><button class="c-btn c-btn-form" type="submit">Entrar na lista</button><p class="c-form-note">O e-mail fica guardado só para avisar você sobre a primeira temporada, e você pode pedir para sair quando quiser.</p></div></form></section><section class="c-sec c-faq" id="perguntas"><p class="c-kicker">Perguntas</p><h2 class="c-h2">O que perguntam antes de escrever.</h2><dl class="c-qa"><div class="c-qa-item"><dt>Isto é uma escola?</dt><dd>Não, e não vai ser tão cedo: escola no Brasil precisa de autorização de funcionamento. A colonia começa como colônia de férias, de uma a duas semanas.</dd></div><div class="c-qa-item"><dt>Quando abre?</dt><dd>Não há data. A primeira temporada será em terreno alugado, com um grupo pequeno de famílias.</dd></div><div class="c-qa-item"><dt>Para que idade?</dt><dd>De 3 a 8 anos. É a faixa da primeira turma, e nesta fase a colonia não abre exceção para fora dela.</dd></div><div class="c-qa-item"><dt>Os adultos precisam participar?</dt><dd>Precisam estar no lugar durante a temporada. Participar do programa de adultos é opcional: quem quiser toca o próprio trabalho e entra só no que fizer sentido.</dd></div><div class="c-qa-item"><dt>Onde vai ser?</dt><dd>Ainda não está decidido. A ideia é natureza de verdade, a algumas horas de São Paulo: terra, água e mato. O terreno ainda está sendo escolhido.</dd></div><div class="c-qa-item"><dt>As famílias vão morar lá?</dt><dd>Não por enquanto. Na temporada a família fica uma ou duas semanas, sempre junta. Morar no lugar é outra coisa, e não está no plano de agora.</dd></div><div class="c-qa-item"><dt>Quem são as famílias fundadoras?</dt><dd>As primeiras a entrar. Fazem a primeira temporada, participam das decisões do começo e ajudam a colonia a existir.</dd></div><div class="c-qa-item"><dt>Quanto custa?</dt><dd>Ainda não há preço, e nada está à venda. A temporada vem antes de qualquer número: é ela que mostra o custo real de operar.</dd></div><div class="c-qa-item"><dt>O que é o tutor de IA?</dt><dd>Duas horas por manhã, cada criança no próprio ponto, com um mentor humano para cada seis a oito. O tutor não entrega a resposta: pede tentativa, dá dica, e o mentor entra quando a dica não basta.</dd></div><div class="c-qa-item"><dt>Como eu entro?</dt><dd>Pelo formulário da página das famílias fundadoras: um e-mail e você entra na lista de espera. Quando a primeira temporada tiver data, a colonia escreve para esse endereço. Não é uma vaga nem uma reserva. Também dá para escrever para ola@colonia.earth.</dd></div><div class="c-qa-item"><dt>As imagens são o lugar de verdade?</dt><dd>Não. São ilustrações de conceito, não projeto de arquitetura. Nada foi construído.</dd></div></dl></section></main><footer class="c-footer"><div class="c-footer-left"><a class="c-footer-ig" href="https://www.instagram.com/colonia.earth" target="_blank" rel="noreferrer">@colonia.earth</a></div><span class="c-footer-note"></span><div class="c-footer-right"><span class="c-footer-human">Feito com ❤️ por humanos</span></div></footer></main>
 <script>
 (function () {
   var form = document.querySelector('form.c-form');
   if (!form) { return; }
+  var KEY = '';
+  var ACTION = 'https://api.web3forms.com/submit';
   var EMAIL = 'ola@colonia.earth';
+  var input = form.querySelector('[name="email"]');
+  var btn = form.querySelector('button[type="submit"]');
+  function say(cls, html) {
+    var el = form.querySelector('.' + cls);
+    if (!el) { el = document.createElement('p'); el.className = cls; form.appendChild(el); }
+    el.innerHTML = html;
+  }
   form.addEventListener('submit', function (ev) {
     ev.preventDefault();
-    function get(n) {
-      var el = form.querySelector('[name="' + n + '"]');
-      return el ? String(el.value || '').trim() : '';
+    var value = input ? String(input.value || '').trim() : '';
+    if (!value) { return; }
+    if (!KEY) {
+      window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('colonia lista de espera') + '&body=' + encodeURIComponent('E-mail: ' + value);
+      return;
     }
-    var lines = [
-      'Nome: ' + get('nome'),
-      'WhatsApp: ' + get('whatsapp'),
-      'Cidade: ' + get('cidade'),
-      'Filhos e idades: ' + get('filhos'),
-      'Estadia: ' + (get('semanas') || 'a decidir'),
-      'Quando: ' + (get('quando') || 'sem data')
-    ];
-    if (get('origem')) { lines.push('Como chegou: ' + get('origem')); }
-    if (get('email')) { lines.push('E-mail: ' + get('email')); }
-    window.location.href = 'mailto:' + EMAIL +
-      '?subject=' + encodeURIComponent('Quero conversar sobre a colonia') +
-      '&body=' + encodeURIComponent(lines.join('\n'));
-    var ok = form.querySelector('.c-form-ok');
-    if (!ok) {
-      ok = document.createElement('p');
-      ok.className = 'c-form-ok';
-      ok.textContent = 'Pronto. Se o e-mail nao abriu, escreve para ' + EMAIL + '.';
-      form.appendChild(ok);
-    }
+    if (btn) { btn.disabled = true; btn.textContent = 'Enviando'; }
+    var q = new URLSearchParams(window.location.search);
+    var canal = [q.get('utm_source'), q.get('utm_medium'), q.get('utm_campaign')].filter(Boolean).join(' / ');
+    fetch(ACTION, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        access_key: KEY,
+        email: value,
+        subject: 'colonia lista de espera',
+        from_name: 'colonia.earth',
+        canal: canal || 'direto',
+        pagina: window.location.pathname
+      })
+    }).then(function (r) { return r.json(); }).then(function (d) {
+      if (d && (d.success === true || d.success === 'true')) {
+        say('c-form-ok', 'Pronto. O seu e-mail esta na lista: a colonia escreve quando a primeira temporada tiver data.');
+        if (input) { input.value = ''; input.setAttribute('readonly', 'readonly'); }
+        if (btn) { btn.style.display = 'none'; }
+      } else { throw new Error('fail'); }
+    }).catch(function () {
+      say('c-form-err', 'Nao deu para enviar agora. Escreva para <a href="mailto:' + EMAIL + '">' + EMAIL + '</a> e a colonia poe voce na lista.');
+      if (btn) { btn.disabled = false; btn.textContent = 'Entrar na lista'; }
+    });
   });
 })();
 </script>
