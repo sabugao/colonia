@@ -1365,7 +1365,7 @@ body { color: var(--c-ink); }
     padding: 28px var(--c-pad) 36px;
     background: var(--c-ink);
     color: rgba(255, 255, 255, 0.6);
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.6;
 }
 .c-footer-brand { font-weight: 600; color: var(--c-paper); letter-spacing: -0.01em; font-size: 14px; }
@@ -1426,8 +1426,8 @@ body { color: var(--c-ink); }
 
 .c-bleed { margin: clamp(32px, 5vw, 64px) 0 0; }
 .c-bleed img { display: block; width: 100%; height: auto; }
-.c-bleed figcaption { padding: 14px var(--c-pad) 0; font-size: 15px; line-height: 1.55; color: var(--c-ink-2); max-width: 78ch; }
-.c-bleed figcaption .c-frame-cap-label { display: block; margin: 0 0 4px; }
+.c-bleed figcaption { padding: 18px var(--c-pad) 0; font-size: 16px; line-height: 1.55; color: var(--c-ink-2); max-width: 72ch; }
+.c-bleed figcaption .c-frame-cap-label { display: block; margin: 0 0 8px; }
 
 .c-cols-moradia { margin-top: clamp(32px, 5vw, 64px); align-items: center; }
 .c-moradia-img { display: block; width: 100%; height: auto; border-radius: 6px; }
@@ -1491,7 +1491,8 @@ body { color: var(--c-ink); }
 .c-bar, .c-index, .c-footer {
     border-bottom-width: 0;
     border-top-width: 0;
-    background-image: linear-gradient(var(--c-rule, var(--c-hairline)), var(--c-rule, var(--c-hairline)));
+    background-image: linear-gradient(var(--c-rule, var(--c-hairline)), var(--c-rule, var(--c-hairline))),
+        linear-gradient(var(--c-rule, var(--c-hairline)), var(--c-rule, var(--c-hairline)));
     background-repeat: no-repeat;
     background-size: 34% 1px, 58% 1px;
     background-position: 0 100%, 100% 100%;
@@ -1500,7 +1501,8 @@ body { color: var(--c-ink); }
 
 .c-devolve-item, .c-step, .c-list li, .c-proof, .c-dark .c-note {
     border-top-width: 0;
-    background-image: linear-gradient(var(--c-rule, var(--c-hairline)), var(--c-rule, var(--c-hairline)));
+    background-image: linear-gradient(var(--c-rule, var(--c-hairline)), var(--c-rule, var(--c-hairline))),
+        linear-gradient(var(--c-rule, var(--c-hairline)), var(--c-rule, var(--c-hairline)));
     background-repeat: no-repeat;
     background-size: 38% 1px, 54% 1px;
     background-position: 0 0, 100% 0;
@@ -1589,8 +1591,8 @@ body { color: var(--c-ink); }
 .c-bar-brand { display: inline-flex; align-items: center; text-decoration: none; }
 .c-bar-nav { display: flex; align-items: center; gap: clamp(12px, 2.2vw, 30px); }
 .c-bar-nav a {
-    font-size: 12px;
-    letter-spacing: 0.14em;
+    font-size: 13px;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--c-ink-2);
     text-decoration: none;
@@ -1658,7 +1660,7 @@ body { color: var(--c-ink); }
 
 /* The bleed figure sits outside a padded section on the spaces page: its caption
    has to step back in by two pads to line up with the text column. */
-.c-bleed figcaption { padding-left: calc(var(--c-pad) * 2); padding-right: calc(var(--c-pad) * 2); }
+.c-bleed figcaption { padding-left: var(--c-pad); padding-right: var(--c-pad); }
 .c-gallery { padding-top: clamp(32px, 4.5vw, 64px); }
 
 /* ---- Community: the three cards sit in the same grid as "o que devolve" ---- */
@@ -1787,19 +1789,20 @@ body { color: var(--c-ink); }
 }
 .c-frame-cap {
     display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 6px 22px;
-    padding: 14px var(--c-pad) 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 18px var(--c-pad) 0;
 }
 .c-frame-cap-label {
-    font-size: 11px;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--c-ochre-deep);
-    white-space: nowrap;
+    font-size: clamp(18px, 1.5vw, 21px);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    text-transform: none;
+    color: var(--c-ink);
 }
-.c-frame-cap-text { margin: 0; font-size: 15px; line-height: 1.55; color: var(--c-ink-2); max-width: 64ch; }
+.c-frame-cap-text { margin: 0; font-size: 16px; line-height: 1.55; color: var(--c-ink-2); max-width: 62ch; }
 
 /* The line over the photo: Dan's words, kept as he wrote them. */
 .c-veil { position: relative; overflow: hidden; }
