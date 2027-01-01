@@ -88,3 +88,31 @@ html,body{
   -webkit-mask-image:var(--col-mark);-webkit-mask-repeat:no-repeat;-webkit-mask-position:left center;-webkit-mask-size:contain;
   mask-image:var(--col-mark);mask-repeat:no-repeat;mask-position:left center;mask-size:contain;
 }
+
+/* ===== 19h36 · header e hero maiores, CTA no topo das paginas internas ===== */
+@media (min-width:1024px){
+.col-hero-mark img{width:96px;height:auto}
+.col-nav{gap:20px}
+.col-nav a{font-size:14px;letter-spacing:-0.01em}
+.col-nav-familia{font-size:14px;padding:7px 15px}
+.col-hero-side{grid-template-columns:480px;max-width:480px}
+.col-hero-tag{font-size:18px;line-height:28px;max-width:50ch}
+.col-cta{font-size:15px;padding:16px 28px}
+}
+@media (min-width:1600px){
+.col-hero-mark img{width:108px}
+.col-nav a{font-size:15px}
+.col-nav-familia{font-size:15px}
+.col-hero-side{grid-template-columns:540px;max-width:540px}
+.col-hero-tag{font-size:19px;line-height:30px;max-width:52ch}
+.col-cta{font-size:16px;padding:17px 30px}
+}
+@media (max-width:1023px){
+.col-nav a{font-size:13px}
+.col-nav-familia{font-size:13px}
+.col-hero-mark img{width:76px}
+.col-hero-tag{font-size:15.5px;line-height:25px}
+}
+.col-hero-acao{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.col-cta--topo{cursor:pointer}
+@media (max-width:600px){.col-hero-acao{margin-top:22px}}
