@@ -130,3 +130,13 @@ html,body{
 .col-hero-mark{display:inline-flex;align-items:center;min-height:44px}
 .col-nav-familia,.col-tema{height:44px}
 .col-nav a{min-height:44px;display:inline-flex;align-items:center}
+
+/* ===== 19h49 · header no celular: marca e tema na primeira linha, navegacao na segunda ===== */
+@media (max-width:700px){
+  .col-hero-top{flex-wrap:wrap;row-gap:10px}
+  .col-top-right{display:contents}
+  .col-hero-brand{order:1}
+  .col-tema{order:2;margin-left:auto}
+  .col-nav{order:3;flex-basis:100%;flex-wrap:wrap;justify-content:flex-start;gap:6px 16px}
+  .col-nav a{padding:6px 0}
+}
