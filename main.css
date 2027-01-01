@@ -163,15 +163,12 @@ html,body{
 
 /* ===== area da familia: vitrine de objetos (2027-01-01) ===== */
 .col-vitrine{display:grid;gap:26px;margin-top:26px}
-.col-peca{display:grid;gap:12px;align-content:start}
+.col-peca{display:grid;gap:12px;align-content:start;align-items:start}
 .col-peca .col-body{margin:0}
-.col-peca-visual{height:210px;border:1px solid var(--col-line);border-radius:14px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:0}
-
-.col-peca-visual--carimbos{display:grid;grid-template-columns:1fr 1fr;place-items:center;gap:12px;padding:14px}
+.col-peca-visual{aspect-ratio:16/10;box-sizing:border-box;border:1px solid var(--col-line);border-radius:14px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:0}
 .col-peca-visual--brassao{padding:10px}
-.col-peca-visual--brassao .col-brasao-svg{display:block;height:188px;width:188px}
+.col-peca-visual--brassao .col-brasao-svg{display:block;height:100%;width:auto;max-width:100%}
+.col-peca-visual--carimbos{display:grid;grid-template-columns:1fr 1fr;place-items:center;gap:10px;padding:14px}
 .col-peca-visual--carimbos .col-carimbo-impresso{display:block;width:100%;height:auto;max-width:100%}
-
-.col-peca-visual--retrato img{display:block;width:100%;height:210px;object-fit:cover;object-position:center 72%}
+.col-peca-visual--retrato img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 72%}
 @media (min-width:820px){.col-vitrine{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
-@media (max-width:600px){.col-peca-visual{height:180px}.col-peca-visual--retrato img{height:180px}.col-peca-visual--brassao .col-brasao-svg{height:158px;width:158px}}
