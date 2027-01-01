@@ -11,5 +11,15 @@
 <body>
 <div id="root"></div>
 <script type="module" src="/main.js"></script>
+<script>
+(function(){function add(){var h=document.querySelector(".col-hero-inner")||document.querySelector(".col-hero");
+if(!h||h.querySelector(".col-cta"))return;
+var o=document.querySelector(".col-cta");if(!o)return;
+var w=document.createElement("div");w.className="col-hero-acao";
+var b=document.createElement("button");b.type="button";b.className="col-cta col-cta--topo";b.textContent=o.textContent.trim();
+b.addEventListener("click",function(e){e.preventDefault();o.click();});
+w.appendChild(b);h.appendChild(w);}
+add();new MutationObserver(function(){if(!document.querySelector(".col-cta--topo"))add();}).observe(document.body,{childList:true,subtree:true});})();
+</script>
 </body>
 </html>
