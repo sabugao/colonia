@@ -168,6 +168,8 @@ html,body{
 .col-peca-visual{height:210px;border:1px solid var(--col-line);border-radius:14px;overflow:hidden;display:grid;place-items:center;padding:18px}
 .col-peca-visual--pins{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center}
 .col-peca-visual--carimbos{grid-template-columns:1fr 1fr;gap:12px;padding:14px}
+.col-peca-visual--brassao{padding:8px}
+.col-peca-visual--brassao .col-brasao-svg{display:block;height:100%;width:auto;max-width:100%}
 .col-peca-visual--carimbos .col-carimbo-impresso{display:block;width:100%;height:auto;max-width:100%}
 .col-peca-visual--retrato{padding:0}
 .col-peca-visual--retrato img{display:block;width:100%;height:100%;object-fit:cover}
