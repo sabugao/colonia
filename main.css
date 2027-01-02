@@ -296,6 +296,3 @@ html,body{
 /* z12: foto do hero 3%% maior que a caixa, para o bitmap cobrir a borda ate o pixel */
 .col-hero--foto{background-size:cover, auto 103%}
 @media (min-aspect-ratio: 21/10){.col-hero--foto{background-size:cover, 103% auto}}
-/* rodapé: folga para o botão flutuante do Olo não cobrir Termos/Privacidade */
-.col-foot-base{padding-right:80px}
-@media (max-width:700px){.col-foot-base{padding-right:70px}}
