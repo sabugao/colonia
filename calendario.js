@@ -9,20 +9,21 @@
   var SEM = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"];
 
   var CSS = [
-    "#col-cal{margin:0 auto;max-width:1080px;padding:clamp(28px,5vw,64px) clamp(20px,5vw,48px);border-top:1px solid rgba(242,237,232,.14)}",
-    "#col-cal .col-cal-kicker{margin:0 0 10px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#c9a64a}",
-    "#col-cal h2{margin:0 0 10px;font-family:'Aime',Georgia,serif;font-weight:400;font-size:clamp(26px,3.4vw,40px);line-height:1.06;letter-spacing:-.015em;color:#f2ede8}",
-    "#col-cal .col-cal-lead{margin:0 0 26px;max-width:56ch;font-size:15px;line-height:1.6;color:rgba(242,237,232,.72)}",
+    "#col-cal{--cal-ink:#f2ede8;--cal-ink-2:rgba(242,237,232,.72);--cal-ink-3:rgba(242,237,232,.46);--cal-line:rgba(242,237,232,.15);--cal-line-2:rgba(242,237,232,.16);--cal-ochre:#c9a64a;--cal-gold:#f0dca8;--cal-fill:rgba(242,237,232,.03);margin:0 auto;max-width:1080px;padding:clamp(28px,5vw,64px) clamp(20px,5vw,48px);border-top:1px solid var(--cal-line)}",
+    ":root[data-colonia-tema=claro] #col-cal{--cal-ink:#16241e;--cal-ink-2:rgba(22,36,30,.78);--cal-ink-3:rgba(22,36,30,.54);--cal-line:rgba(22,36,30,.14);--cal-line-2:rgba(22,36,30,.16);--cal-ochre:#8a6820;--cal-gold:#16241e;--cal-fill:rgba(22,36,30,.025)}",
+    "#col-cal .col-cal-kicker{margin:0 0 10px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--cal-ochre)}",
+    "#col-cal h2{margin:0 0 10px;font-family:'Aime',Georgia,serif;font-weight:400;font-size:clamp(26px,3.4vw,40px);line-height:1.06;letter-spacing:-.015em;color:var(--cal-ink)}",
+    "#col-cal .col-cal-lead{margin:0 0 26px;max-width:56ch;font-size:15px;line-height:1.6;color:var(--cal-ink-2)}",
     "#col-cal .col-cal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}",
-    "#col-cal .col-cal-mes{border:1px solid rgba(242,237,232,.16);border-radius:16px;padding:14px 14px 12px;background:rgba(242,237,232,.03)}",
-    "#col-cal .col-cal-mes-nome{display:block;margin:0 0 10px;font-family:'Aime',Georgia,serif;font-size:17px;color:#f2ede8}",
+    "#col-cal .col-cal-mes{border:1px solid var(--cal-line-2);border-radius:16px;padding:14px 14px 12px;background:var(--cal-fill)}",
+    "#col-cal .col-cal-mes-nome{display:block;margin:0 0 10px;font-family:'Aime',Georgia,serif;font-size:17px;color:var(--cal-ink)}",
     "#col-cal .col-cal-sem{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;margin-bottom:5px}",
-    "#col-cal .col-cal-sem span{font-size:9px;letter-spacing:.06em;text-transform:uppercase;text-align:center;color:rgba(242,237,232,.42)}",
+    "#col-cal .col-cal-sem span{font-size:9px;letter-spacing:.06em;text-transform:uppercase;text-align:center;color:var(--cal-ink-3)}",
     "#col-cal .col-cal-dias{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}",
-    "#col-cal .col-cal-d{height:28px;display:flex;align-items:center;justify-content:center;border-radius:7px;font-size:12px;color:rgba(242,237,232,.42)}",
+    "#col-cal .col-cal-d{height:28px;display:flex;align-items:center;justify-content:center;border-radius:7px;font-size:12px;color:var(--cal-ink-3)}",
     "#col-cal .col-cal-d.vazio{opacity:0}",
-    "#col-cal .col-cal-d.fim{background:rgba(201,166,74,.2);color:#f0dca8;font-weight:500}",
-    "#col-cal .col-cal-nota{margin:18px 0 0;max-width:60ch;font-size:12.5px;line-height:1.55;color:rgba(242,237,232,.55)}",
+    "#col-cal .col-cal-d.fim{background:rgba(201,166,74,.22);color:var(--cal-gold);font-weight:500}",
+    "#col-cal .col-cal-nota{margin:18px 0 0;max-width:60ch;font-size:12.5px;line-height:1.55;color:var(--cal-ink-3)}",
     "@media (max-width:900px){#col-cal .col-cal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}",
     "@media (max-width:620px){#col-cal .col-cal-grid{grid-template-columns:1fr}#col-cal .col-cal-d{height:30px}}"
   ].join("");
