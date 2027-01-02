@@ -11,11 +11,58 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20270102k">
 <link rel="manifest" href="/site.webmanifest?v=20270102k">
 <meta name="theme-color" content="#1b2823">
-<link rel="stylesheet" href="/main.css?v=20270102u">
+<link rel="stylesheet" href="/main.css?v=20270102v">
+<script id="col-meta">
+(function(){
+var S="https://colonia.earth";
+var R={
+"/":["colonia — fins de semana na natureza para crianças de 3 a 8 anos","Um lugar na serra, perto de São Paulo, onde famílias passam o fim de semana com crianças de 3 a 8 anos. Brincar, plantar, cozinhar e viver em comunidade."],
+"/dias":["Os dias na colonia — como é um fim de semana","O roteiro de um fim de semana: a chegada, a muda, o fogo, a mesa, o retrato. Do sábado de manhã ao domingo à tarde."],
+"/parte":["Faça parte — famílias fundadoras e escolas","Duas formas de fazer parte da colonia: famílias fundadoras, que entram no primeiro ciclo, e o programa para escolas. Com preços."],
+"/manifesto":["Manifesto da colonia","Por que a colonia existe: o que queremos que as crianças levem, e o que não queremos que elas percam."],
+"/jornal":["Jornal da colonia","Textos sobre a colonia: por que ela existe, como nasceu, e as famílias por dentro."],
+"/familia":["Área da família — colonia","O brasão, os carimbos, os retratos e as próximas datas da temporada."],
+"/familia/dentro":["Área da família — por dentro","Como é a área de uma família da colonia, por dentro."],
+"/termos":["Termos — colonia","As condições de uso e de reserva da colonia."],
+"/privacidade":["Privacidade — colonia","Como a colonia trata os dados das famílias."],
+"/jornal/por-que-a-colonia-existe":["Por que a colonia existe — Jornal da colonia","A razão de existir da colonia, escrita para quem está decidindo se entra."],
+"/jornal/como-a-colonia-nasceu":["Como a colonia nasceu — Jornal da colonia","De onde veio a ideia e o que veio antes do primeiro fim de semana."],
+"/jornal/as-familias-por-dentro":["As famílias por dentro — Jornal da colonia","Quem são as famílias que entram no primeiro ciclo."]
+};
+function set(tag,sel,attrs){var el=document.head.querySelector(sel);if(!el){el=document.createElement(tag);document.head.appendChild(el);}for(var k in attrs)el.setAttribute(k,attrs[k]);}
+function meta(){
+var p=location.pathname.replace(/\/+$/,"")||"/";var m=R[p]||R["/"];
+document.title=m[0];
+set("meta",'meta[name="description"]',{name:"description",content:m[1]});
+set("link",'link[rel="canonical"]',{rel:"canonical",href:S+p});
+set("meta",'meta[property="og:title"]',{property:"og:title",content:m[0]});
+set("meta",'meta[property="og:description"]',{property:"og:description",content:m[1]});
+set("meta",'meta[property="og:url"]',{property:"og:url",content:S+p});
+set("meta",'meta[property="og:type"]',{property:"og:type",content:p.indexOf("/jornal/")===0?"article":"website"});
+set("meta",'meta[property="og:site_name"]',{property:"og:site_name",content:"colonia"});
+set("meta",'meta[property="og:locale"]',{property:"og:locale",content:"pt_BR"});
+set("meta",'meta[property="og:image"]',{property:"og:image",content:S+"/og-colonia.jpg"});
+set("meta",'meta[property="og:image:width"]',{property:"og:image:width",content:"1200"});
+set("meta",'meta[property="og:image:height"]',{property:"og:image:height",content:"630"});
+set("meta",'meta[name="twitter:card"]',{name:"twitter:card",content:"summary_large_image"});
+set("meta",'meta[name="twitter:title"]',{name:"twitter:title",content:m[0]});
+set("meta",'meta[name="twitter:description"]',{name:"twitter:description",content:m[1]});
+set("meta",'meta[name="twitter:image"]',{name:"twitter:image",content:S+"/og-colonia.jpg"});
+var ld=document.getElementById("col-jsonld");
+if(!ld){ld=document.createElement("script");ld.type="application/ld+json";ld.id="col-jsonld";document.head.appendChild(ld);}
+ld.textContent=JSON.stringify({"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":S+"/#org","name":"colonia","url":S+"/","logo":S+"/colonia-wordmark-creme.png","description":"Fins de semana na natureza para famílias com crianças de 3 a 8 anos, na serra da Mantiqueira."},
+{"@type":"WebSite","@id":S+"/#site","url":S+"/","name":"colonia","inLanguage":"pt-BR","publisher":{"@id":S+"/#org"}}]});
+}
+meta();
+["pushState","replaceState"].forEach(function(k){var o=history[k];history[k]=function(){var r=o.apply(this,arguments);try{meta()}catch(e){}return r;};});
+window.addEventListener("popstate",function(){try{meta()}catch(e){}});
+})();
+</script>
 </head>
 <body>
 <div id="root"></div>
-<script type="module" src="/main.js?v=20270102u"></script>
+<script type="module" src="/main.js?v=20270102v"></script>
 <script>
 (function(){
 /* 1 · CTA no topo: copia o CTA que a pagina ja tem, com o mesmo rotulo e destino */
