@@ -229,3 +229,6 @@ html,body{
 .col-carimbo-impresso .col-carimbo-ic path,.col-carimbo-impresso .col-carimbo-estacao path{fill:none}
 :root[data-colonia-tema=claro] .col-carimbo-impresso text{fill:var(--carimbo-tinta-claro)}
 :root[data-colonia-tema=claro] .col-carimbo-impresso .col-carimbo-borda,:root[data-colonia-tema=claro] .col-carimbo-impresso .col-carimbo-borda-in,:root[data-colonia-tema=claro] .col-carimbo-impresso .col-carimbo-fio,:root[data-colonia-tema=claro] .col-carimbo-impresso .col-carimbo-ic,:root[data-colonia-tema=claro] .col-carimbo-impresso .col-carimbo-estacao{stroke:var(--carimbo-tinta-claro)}
+
+/* um unico tamanho de botao: ancora e button mediam diferente (content-box vs border-box) */
+.col-cta,.col-cta span,.col-day,.col-tema,.col-social,.col-foot-familia{box-sizing:border-box}
