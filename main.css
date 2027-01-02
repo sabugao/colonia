@@ -252,3 +252,6 @@ html,body{
 .col-foot-legal{margin:0 0 0 auto;font-size:11.5px;letter-spacing:.04em;color:var(--col-ink-3)}
 .col-foot-legal a{color:inherit;text-decoration:none;border-bottom:1px solid transparent;transition:color .2s ease,border-color .2s ease}
 .col-foot-legal a:hover,.col-foot-legal a:focus-visible{color:var(--col-cream);border-bottom-color:var(--col-line-2)}
+
+/* carimbo: wordmark como imagem creme (nao depende de fill em texto SVG) */
+.col-carimbo-marca-img{opacity:.82}
