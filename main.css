@@ -255,3 +255,8 @@ html,body{
 
 /* carimbo: wordmark como imagem creme (nao depende de fill em texto SVG) */
 .col-carimbo-marca-img{opacity:.82}
+
+/* previsao do tempo no footer */
+.col-clima{display:inline-flex;align-items:center;gap:7px;font-size:12px;letter-spacing:.02em;color:var(--col-ink-2,#6b6b62);white-space:nowrap;align-self:center}
+.col-clima svg{opacity:.75;flex:0 0 auto}
+@media (max-width:640px){.col-foot-top{flex-direction:column;align-items:flex-start;gap:14px}.col-clima{order:2}}
