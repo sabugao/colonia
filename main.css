@@ -289,9 +289,3 @@ html,body{
 
 /* Carimbo no tema claro: o wordmark da marca e creme e sumia no fundo claro. Pinta em tinta escura. */
 :root[data-colonia-tema=claro] .col-carimbo-marca-img{filter:brightness(0) saturate(100%)}
-
-/* /familia — fecho da vitrine: o convite para ver a área por dentro mora na mesma seção dos cards */
-.col-vitrine-fecho{display:flex;align-items:center;justify-content:space-between;gap:20px 22px;flex-wrap:wrap;margin-top:30px}
-.col-vitrine-fecho .col-body{margin:0;max-width:64ch}
-.col-vitrine-fecho .col-cta-row{margin:0}
-@media (max-width:640px){.col-vitrine-fecho{margin-top:24px}}
