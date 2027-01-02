@@ -83,11 +83,13 @@
         '<input class="col-fp-input" id="col-fp-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="voce@email.com">' +
         '<label class="col-fp-label" for="col-fp-zap">WhatsApp</label>' +
         '<input class="col-fp-input" id="col-fp-zap" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 90000-0000">' +
+        '<label class="col-fp-label" for="col-fp-criancas">Quantas crianças, e que idades?</label>' +
+        '<input class="col-fp-input" id="col-fp-criancas" name="criancas" type="text" placeholder="duas, 4 e 7 anos">' +
         '<p class="col-fp-err" id="col-fp-err" role="alert">Não deu para enviar agora. Tenta de novo, ou entra no grupo.</p>' +
         '<button class="col-fp-btn" type="submit"><span>Enviar</span></button>' +
         '<p class="col-fp-nota">Usamos seus dados para falar das datas e das vagas. <a href="/privacidade">Privacidade</a>.</p>' +
         '<p class="col-fp-sep">ou fala direto</p>' +
-        '<p class="col-fp-alt"><a href="' + ZAP + '" target="_blank" rel="noreferrer">WhatsApp da colonia</a> · <a href="mailto:' + EMAIL + '?subject=' + encodeURIComponent('colonia — faça parte') + '">' + EMAIL + '</a> · <a href="' + WHATS + '" target="_blank" rel="noreferrer">grupo</a></p>'
+        '<p class="col-fp-alt"><a href="' + ZAP + '" target="_blank" rel="noreferrer">Falar no WhatsApp</a> · <a href="mailto:' + EMAIL + '?subject=' + encodeURIComponent('colonia — faça parte') + '">Falar no e-mail</a> · <a href="' + WHATS + '" target="_blank" rel="noreferrer">Entrar no grupo</a></p>'
       );
     }
     return (
@@ -153,6 +155,12 @@
       err.className = "col-fp-err is-on";
       return;
     }
+    var criancas = card.querySelector("#col-fp-criancas");
+    if (!criancas.value.trim()) {
+      err.textContent = "Conta quantas crianças vêm e as idades: é com isso que a gente monta a turma.";
+      err.className = "col-fp-err is-on";
+      return;
+    }
     if (zap.value.replace(/\D/g, "").length < 10) {
       err.textContent = "Precisamos do WhatsApp com DDD: é por lá que a conversa acontece.";
       err.className = "col-fp-err is-on";
@@ -172,6 +180,7 @@
         nome: nome.value.trim(),
         email: email.value.trim(),
         whatsapp: zap.value.trim(),
+        criancas: criancas.value.trim(),
         pagina: location.pathname,
         canal: canal() || "direto",
         _subject: "colonia — faça parte"
