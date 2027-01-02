@@ -1,13 +1,15 @@
 /* colonia — "Faça parte": um CTA só no site inteiro.
    Todo .col-cta abre este painel. Dentro dele mora o link do grupo do WhatsApp.
-   Enquanto a janela estiver fechada, o painel diz "Inscrição em breve" em vez de pedir dados.
-   Para abrir a inscrição: janelaAberta = true e endpoint do envio preenchido. */
+   O envio vai para o Formspree da lista (xnpvrnlq), com WhatsApp direto e e-mail como alternativas.
+   Para fechar a janela: janelaAberta = false e o painel volta a dizer "Inscrição em breve". */
 (function () {
   var CFG = {
-    janelaAberta: false,
-    endpoint: "" /* Formspree: "https://formspree.io/f/xxxxxxxx" */
+    janelaAberta: true,
+    endpoint: "https://formspree.io/f/xnpvrnlq"
   };
   var WHATS = "https://chat.whatsapp.com/L6gXbRhzXC4HzPnpDpNq9S";
+  var ZAP = "https://wa.me/5511998441306?text=" + encodeURIComponent("Olá! Vi o site da colonia e queria saber das datas e das vagas da temporada.");
+  var EMAIL = "ola@colonia.earth";
 
   var CSS = [
     "html.col-fp-lock{overflow:hidden}",
@@ -45,6 +47,9 @@
     "#col-fp .col-fp-link{justify-self:center;margin:6px 0 0;font-size:12.5px;letter-spacing:.01em;color:rgba(27,40,35,.7);",
     "text-decoration:none;border-bottom:1px solid rgba(27,40,35,.22);padding-bottom:2px}",
     "#col-fp .col-fp-link:hover,#col-fp .col-fp-link:focus-visible{color:#1b2823;border-bottom-color:#1b2823}",
+    "#col-fp .col-fp-alt{margin:2px 0 0;font-size:12.5px;line-height:1.7;color:rgba(27,40,35,.55);text-align:center}",
+    "#col-fp .col-fp-alt a{color:rgba(27,40,35,.78);text-decoration:none;border-bottom:1px solid rgba(27,40,35,.24)}",
+    "#col-fp .col-fp-alt a:hover,#col-fp .col-fp-alt a:focus-visible{color:#1b2823;border-bottom-color:#1b2823}",
     "#col-fp .col-fp-sep{display:flex;align-items:center;gap:12px;margin:10px 0 2px;font-size:11px;",
     "letter-spacing:.12em;text-transform:uppercase;color:rgba(27,40,35,.42)}",
     "#col-fp .col-fp-sep:before,#col-fp .col-fp-sep:after{content:'';flex:1;height:1px;background:rgba(27,40,35,.14)}",
@@ -81,7 +86,8 @@
         '<p class="col-fp-err" id="col-fp-err" role="alert">Não deu para enviar agora. Tenta de novo, ou entra no grupo.</p>' +
         '<button class="col-fp-btn" type="submit"><span>Enviar</span></button>' +
         '<p class="col-fp-nota">Usamos seus dados para falar das datas e das vagas. <a href="/privacidade">Privacidade</a>.</p>' +
-        '<a class="col-fp-link" href="' + WHATS + '" target="_blank" rel="noreferrer">Prefere o grupo do WhatsApp?</a>'
+        '<p class="col-fp-sep">ou fala direto</p>' +
+        '<p class="col-fp-alt"><a href="' + ZAP + '" target="_blank" rel="noreferrer">WhatsApp da colonia</a> · <a href="mailto:' + EMAIL + '?subject=' + encodeURIComponent('colonia — faça parte') + '">' + EMAIL + '</a> · <a href="' + WHATS + '" target="_blank" rel="noreferrer">grupo</a></p>'
       );
     }
     return (
@@ -90,7 +96,8 @@
       '<h2 class="col-fp-title" id="col-fp-t">A inscrição abre com a temporada 2027.</h2>' +
       '<p class="col-fp-body">O lugar está em construção. A inscrição abre com a temporada e fecha quando enche, e não existe lista de espera. Até lá, as datas e as vagas chegam pelo grupo, no WhatsApp.</p>' +
       '<a class="col-fp-btn" href="' + WHATS + '" target="_blank" rel="noreferrer">Entrar no grupo da colonia</a>' +
-      '<a class="col-fp-btn col-fp-btn--linha" href="/parte">Ver as datas e os preços</a>'
+      '<a class="col-fp-btn col-fp-btn--linha" href="/parte">Ver as datas e os preços</a>' +
+      '<p class="col-fp-alt">ou <a href="mailto:' + EMAIL + '">' + EMAIL + '</a> · <a href="' + ZAP + '" target="_blank" rel="noreferrer">WhatsApp</a></p>'
     );
   }
 
@@ -125,6 +132,13 @@
     return d;
   }
 
+  function canal() {
+    try {
+      var q = new URLSearchParams(location.search);
+      return [q.get("utm_source"), q.get("utm_medium"), q.get("utm_campaign")].filter(Boolean).join(" / ");
+    } catch (e) { return ""; }
+  }
+
   function enviar(e) {
     e.preventDefault();
     var card = e.currentTarget;
@@ -153,7 +167,9 @@
         nome: nome.value.trim(),
         email: email.value.trim(),
         whatsapp: zap.value.trim(),
-        origem: location.pathname
+        pagina: location.pathname,
+        canal: canal() || "direto",
+        _subject: "colonia — faça parte"
       })
     })
       .then(function (r) {
