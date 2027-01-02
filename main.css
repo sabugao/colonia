@@ -205,3 +205,7 @@ html,body{
 
 /* ===== marca em caixa baixa e negrito no manifesto (2027-01-02) ===== */
 .col-sec--leitura .col-leitura-p strong{font-weight:500;font-style:normal}
+
+/* ===== rotulo sempre acima do preenchimento do botao (2027-01-02) ===== */
+.col-cta{isolation:isolate}
+.col-cta:before{z-index:-1}
