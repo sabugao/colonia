@@ -257,33 +257,34 @@ html,body{
 .col-carimbo-marca-img{opacity:.82}
 
 /* previsao do tempo no footer */
-.col-clima{display:inline-flex;align-items:center;gap:7px;font-size:12px;letter-spacing:.02em;color:var(--col-ink-2,#6b6b62);white-space:nowrap;align-self:center}
+.col-clima{display:inline-flex;align-items:center;gap:7px;font-size:14px;letter-spacing:-.01em;color:var(--col-ink-2,#6b6b62);white-space:nowrap;align-self:center}
 .col-clima svg{opacity:.75;flex:0 0 auto}
 @media (max-width:640px){.col-foot-top{flex-direction:column;align-items:flex-start;gap:14px}.col-clima{order:2}}
 
-/* /dias — "O que fica": nove objetos, grade assimétrica com as fotos em primeiro plano */
+/* /dias — "O que fica": nove objetos, grade assimétrica com as fotos em primeiro plano
+   (tudo escopado em .col-pecas para não vazar na .col-vitrine da /familia) */
 .col-pecas{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 22px;margin-top:30px}
-.col-peca{grid-column:span 2;min-width:0}
-.col-peca figure{margin:0;overflow:hidden;border-radius:16px}
-.col-peca img{display:block;width:100%;height:230px;object-fit:cover}
-.col-peca h3{margin:14px 0 0}
-.col-peca p{margin:6px 0 0}
-.col-peca--hero{grid-column:span 6}
-.col-peca--hero img{height:520px}
-.col-peca--hero p{font-size:16px}
-.col-peca--meio{grid-column:span 3}
-.col-peca--meio img{height:330px}
+.col-pecas .col-peca{grid-column:span 2;min-width:0}
+.col-pecas .col-peca figure{margin:0;overflow:hidden;border-radius:16px}
+.col-pecas .col-peca img{display:block;width:100%;height:230px;object-fit:cover}
+.col-pecas .col-peca h3{margin:14px 0 0}
+.col-pecas .col-peca p{margin:6px 0 0}
+.col-pecas .col-peca--hero{grid-column:span 6}
+.col-pecas .col-peca--hero img{height:520px}
+.col-pecas .col-peca--hero p{font-size:16px}
+.col-pecas .col-peca--meio{grid-column:span 3}
+.col-pecas .col-peca--meio img{height:330px}
 @media (max-width:900px){
 .col-pecas{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px}
-.col-peca,.col-peca--meio{grid-column:span 1}
-.col-peca--hero{grid-column:span 2}
-.col-peca img,.col-peca--meio img{height:auto;aspect-ratio:4/3}
-.col-peca--hero img{height:auto;aspect-ratio:3/2}
+.col-pecas .col-peca,.col-pecas .col-peca--meio{grid-column:span 1}
+.col-pecas .col-peca--hero{grid-column:span 2}
+.col-pecas .col-peca img,.col-pecas .col-peca--meio img{height:auto;aspect-ratio:4/3}
+.col-pecas .col-peca--hero img{height:auto;aspect-ratio:3/2}
 }
 @media (max-width:560px){
 .col-pecas{grid-template-columns:1fr}
-.col-peca,.col-peca--meio,.col-peca--hero{grid-column:span 1}
-.col-peca img,.col-peca--meio img,.col-peca--hero img{height:auto;aspect-ratio:4/3}
+.col-pecas .col-peca,.col-pecas .col-peca--meio,.col-pecas .col-peca--hero{grid-column:span 1}
+.col-pecas .col-peca img,.col-pecas .col-peca--meio img,.col-pecas .col-peca--hero img{height:auto;aspect-ratio:4/3}
 }
 
 /* Carimbo no tema claro: o wordmark da marca e creme e sumia no fundo claro. Pinta em tinta escura. */
