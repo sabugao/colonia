@@ -49,9 +49,9 @@
     '<path class="olo-e olo-e--esq" d="M66 78 C58 54 44 29 34 20 C28 14 21 22 26 31 C37 48 55 65 63 82"/>' +
     '<path class="olo-e olo-e--dir" d="M94 78 C102 54 116 29 126 20 C132 14 139 22 134 31 C123 48 105 65 97 82"/>' +
     '<circle class="olo-h" cx="80" cy="105" r="42"/>' +
-    '<circle class="olo-olho olo-olho--esq" cx="60" cy="104" r="11"/>' +
-    '<circle class="olo-olho olo-olho--dir" cx="100" cy="104" r="11"/>' +
-    '<path class="olo-l" d="M80 88 V 122 M80 122 H 92"/>' +
+    '<circle class="olo-olho olo-olho--esq" cx="57" cy="104" r="11"/>' +
+    '<circle class="olo-olho olo-olho--dir" cx="103" cy="104" r="11"/>' +
+    '<path class="olo-l" d="M80 90 V 120 M80 120 H 87"/>' +
     '<path class="olo-bon" d="M58 71 C58 57 102 57 102 71"/>' +
     '<path class="olo-bon-aba" d="M57 71 H 103"/>' +
     '<path class="olo-bon-cabo" d="M80 57 V 49"/>' +
