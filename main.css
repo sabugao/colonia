@@ -285,3 +285,6 @@ html,body{
 .col-peca,.col-peca--meio,.col-peca--hero{grid-column:span 1}
 .col-peca img,.col-peca--meio img,.col-peca--hero img{height:auto;aspect-ratio:4/3}
 }
+
+/* Carimbo no tema claro: o wordmark da marca e creme e sumia no fundo claro. Pinta em tinta escura. */
+:root[data-colonia-tema=claro] .col-carimbo-marca-img{filter:brightness(0) saturate(100%)}
