@@ -209,3 +209,10 @@ html,body{
 /* ===== rotulo sempre acima do preenchimento do botao (2027-01-02) ===== */
 .col-cta{isolation:isolate}
 .col-cta:before{z-index:-1}
+
+/* ===== Area da familia com peso de botao no rodape (2027-01-02) ===== */
+.col-foot-familia{gap:7px;padding:6px 13px;border:1px solid rgba(242,237,232,.24);border-radius:999px;color:rgba(242,237,232,.92)}
+.col-foot-familia:before{content:"";width:5px;height:5px;border-radius:50%;background:var(--col-ochre);display:inline-block;flex:0 0 auto}
+.col-foot-familia:hover,.col-foot-familia:focus-visible{color:var(--col-cream);border-color:rgba(242,237,232,.55);background:rgba(242,237,232,.06)}
+:root[data-colonia-tema=claro] .col-foot-familia{color:rgba(22,36,30,.82);border-color:rgba(22,36,30,.22)}
+:root[data-colonia-tema=claro] .col-foot-familia:hover,:root[data-colonia-tema=claro] .col-foot-familia:focus-visible{color:var(--col-cream);border-color:rgba(22,36,30,.55)}
