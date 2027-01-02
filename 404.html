@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20270102k">
 <link rel="manifest" href="/site.webmanifest?v=20270102k">
 <meta name="theme-color" content="#1b2823">
-<link rel="stylesheet" href="/main.css?v=20270102w">
+<link rel="stylesheet" href="/main.css?v=20270102x">
 <script id="col-meta">
 (function(){
 var S="https://colonia.earth";
@@ -62,7 +62,7 @@ window.addEventListener("popstate",function(){try{meta()}catch(e){}});
 </head>
 <body>
 <div id="root"></div>
-<script type="module" src="/main.js?v=20270102w"></script>
+<script type="module" src="/main.js?v=20270102x"></script>
 <script>
 (function(){
 /* 1 · CTA no topo: copia o CTA que a pagina ja tem, com o mesmo rotulo e destino */
@@ -71,14 +71,8 @@ if(!h||h.querySelector(".col-cta"))return;var o=document.querySelector(".col-cta
 var w=document.createElement("div");w.className="col-hero-acao";
 var b=document.createElement("button");b.type="button";b.className="col-cta col-cta--topo";b.textContent=o.textContent.trim();
 b.addEventListener("click",function(e){e.preventDefault();o.click();});w.appendChild(b);h.appendChild(w);}
-/* 2 · Carimbos: wordmark da marca no lugar do texto, e sem o icone de estacao */
-function carimbos(){var svs=document.querySelectorAll(".col-carimbo-impresso");if(!svs.length)return;
-for(var i=0;i<svs.length;i++){var sv=svs[i];if(sv.querySelector(".col-carimbo-logo"))continue;
-var t=sv.querySelector(".col-carimbo-marca");if(t)t.style.display="none";
-/* wordmark agora vem do proprio componente: sem injecao aqui */}
-if(!document.getElementById("carimbo-fix")){var st=document.createElement("style");st.id="carimbo-fix";
-st.textContent=".col-carimbo-estacao{display:none!important}";document.head.appendChild(st);}}
-function run(){ctaTopo();carimbos();}
+/* 2 · Carimbos: o wordmark e a folha da estacao vem do proprio componente; sem injecao aqui */
+function run(){ctaTopo();}
 run();new MutationObserver(function(){run();}).observe(document.body,{childList:true,subtree:true});
 })();
 </script>
