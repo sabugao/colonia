@@ -202,3 +202,6 @@ html,body{
 /* ===== botoes: rotulo visivel no hover e no foco (2027-01-02) ===== */
 .col-cta--topo:hover,.col-cta--topo:focus-visible{color:var(--col-green);border-color:var(--col-cream)}
 .col-hero-acao .col-cta--topo:hover,.col-hero-acao .col-cta--topo:focus-visible{color:var(--col-green);border-color:var(--col-cream)}
+
+/* ===== marca em caixa baixa e negrito no manifesto (2027-01-02) ===== */
+.col-sec--leitura .col-leitura-p strong{font-weight:500;font-style:normal}
