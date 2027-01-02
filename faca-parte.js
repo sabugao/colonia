@@ -81,7 +81,7 @@
         '<input class="col-fp-input" id="col-fp-nome" name="nome" type="text" autocomplete="name" placeholder="seu nome">' +
         '<label class="col-fp-label" for="col-fp-email">E-mail</label>' +
         '<input class="col-fp-input" id="col-fp-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="voce@email.com">' +
-        '<label class="col-fp-label" for="col-fp-zap">WhatsApp (opcional)</label>' +
+        '<label class="col-fp-label" for="col-fp-zap">WhatsApp</label>' +
         '<input class="col-fp-input" id="col-fp-zap" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 90000-0000">' +
         '<p class="col-fp-err" id="col-fp-err" role="alert">Não deu para enviar agora. Tenta de novo, ou entra no grupo.</p>' +
         '<button class="col-fp-btn" type="submit"><span>Enviar</span></button>' +
@@ -150,6 +150,11 @@
     err.className = "col-fp-err";
     if (!nome.value.trim() || !/.+@.+\..+/.test(email.value)) {
       err.textContent = "Preenche o nome e um e-mail que a gente consiga responder.";
+      err.className = "col-fp-err is-on";
+      return;
+    }
+    if (zap.value.replace(/\D/g, "").length < 10) {
+      err.textContent = "Precisamos do WhatsApp com DDD: é por lá que a conversa acontece.";
       err.className = "col-fp-err is-on";
       return;
     }
