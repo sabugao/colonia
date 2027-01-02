@@ -292,3 +292,7 @@ html,body{
 @media(max-width:767px){.col-inegociavel-detail{grid-column:2}}
 /* hero foto: a imagem cobre a caixa inteira, sem sobra de padding nas bordas */
 .col-hero--foto{background-origin:border-box;background-clip:border-box;background-size:cover;background-repeat:no-repeat}
+
+/* z12: foto do hero 3%% maior que a caixa, para o bitmap cobrir a borda ate o pixel */
+.col-hero--foto{background-size:cover, auto 103%}
+@media (min-aspect-ratio: 21/10){.col-hero--foto{background-size:cover, 103% auto}}
