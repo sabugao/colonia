@@ -216,3 +216,9 @@ html,body{
 .col-foot-familia:hover,.col-foot-familia:focus-visible{color:var(--col-cream);border-color:rgba(242,237,232,.55);background:rgba(242,237,232,.06)}
 :root[data-colonia-tema=claro] .col-foot-familia{color:rgba(22,36,30,.82);border-color:rgba(22,36,30,.22)}
 :root[data-colonia-tema=claro] .col-foot-familia:hover,:root[data-colonia-tema=claro] .col-foot-familia:focus-visible{color:var(--col-cream);border-color:rgba(22,36,30,.55)}
+
+/* jornal: cards viram link para o post */
+.col-jornal a.col-post{text-decoration:none;color:inherit}
+.col-jornal a.col-post:hover .col-post-titulo,.col-jornal a.col-post:focus-visible .col-post-titulo{color:var(--col-ochre)}
+.col-jornal a.col-post:focus-visible{outline:2px solid var(--col-ochre);outline-offset:8px;border-radius:4px}
+.col-post-data{color:var(--col-ochre);opacity:.9}
