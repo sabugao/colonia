@@ -289,3 +289,4 @@ html,body{
 
 /* Carimbo no tema claro: o wordmark da marca e creme e sumia no fundo claro. Pinta em tinta escura. */
 :root[data-colonia-tema=claro] .col-carimbo-marca-img{filter:brightness(0) saturate(100%)}
+@media(max-width:767px){.col-inegociavel-detail{grid-column:2}}
