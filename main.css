@@ -222,3 +222,10 @@ html,body{
 .col-jornal a.col-post:hover .col-post-titulo,.col-jornal a.col-post:focus-visible .col-post-titulo{color:var(--col-ochre)}
 .col-jornal a.col-post:focus-visible{outline:2px solid var(--col-ochre);outline-offset:8px;border-radius:4px}
 .col-post-data{color:var(--col-ochre);opacity:.9}
+
+/* carimbos: tinta explicita (nao depender de currentColor em SVG text) */
+.col-carimbo-impresso text{fill:var(--carimbo-tinta)}
+.col-carimbo-impresso .col-carimbo-borda,.col-carimbo-impresso .col-carimbo-borda-in,.col-carimbo-impresso .col-carimbo-fio,.col-carimbo-impresso .col-carimbo-ic,.col-carimbo-impresso .col-carimbo-estacao{stroke:var(--carimbo-tinta)}
+.col-carimbo-impresso .col-carimbo-ic path,.col-carimbo-impresso .col-carimbo-estacao path{fill:none}
+:root[data-colonia-tema=claro] .col-carimbo-impresso text{fill:var(--carimbo-tinta-claro)}
+:root[data-colonia-tema=claro] .col-carimbo-impresso .col-carimbo-borda,:root[data-colonia-tema=claro] .col-carimbo-impresso .col-carimbo-borda-in,:root[data-colonia-tema=claro] .col-carimbo-impresso .col-carimbo-fio,:root[data-colonia-tema=claro] .col-carimbo-impresso .col-carimbo-ic,:root[data-colonia-tema=claro] .col-carimbo-impresso .col-carimbo-estacao{stroke:var(--carimbo-tinta-claro)}
