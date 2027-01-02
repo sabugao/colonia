@@ -232,3 +232,16 @@ html,body{
 
 /* um unico tamanho de botao: ancora e button mediam diferente (content-box vs border-box) */
 .col-cta,.col-cta span,.col-day,.col-tema,.col-social,.col-foot-familia{box-sizing:border-box}
+
+/* precos */
+.col-precos{display:grid;gap:0;margin-top:22px;border-top:1px solid var(--col-line)}
+.col-preco{display:grid;gap:7px;padding:22px 0;border-bottom:1px solid var(--col-line);align-content:start}
+.col-preco-nome{font-family:var(--ds-font-display);font-weight:400;font-size:20px;line-height:1.2;letter-spacing:-.01em}
+.col-preco-valor{font-family:var(--ds-font-display);font-size:clamp(24px,3vw,30px);line-height:1.1;letter-spacing:-.02em;color:var(--col-ochre)}
+.col-preco-unidade{display:block;margin-top:6px;font-family:inherit;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--col-ink-3)}
+.col-preco-quando{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--col-ink-3)}
+.col-preco-texto{font-size:14.5px;line-height:1.6;color:var(--col-ink-2);max-width:62ch}
+.col-preco-inclui{font-size:13px;line-height:1.55;color:var(--col-ink-3);max-width:62ch}
+.col-preco-politica{margin-top:24px;padding-top:20px;border-top:1px solid var(--col-line)}
+.col-preco-politica .col-body{max-width:70ch}
+@media(min-width:768px){.col-precos{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 34px}.col-preco{padding:26px 0}}
