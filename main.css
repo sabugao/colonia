@@ -172,3 +172,20 @@ html,body{
 .col-peca-visual--carimbos .col-carimbo-impresso{display:block;width:100%;height:auto;max-width:100%}
 .col-peca-visual--retrato img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 72%}
 @media (min-width:820px){.col-vitrine{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
+
+/* ===== manifesto + jornal (2027-01-01) ===== */
+.col-sec--carta{display:grid;justify-items:center}
+.col-carta{margin:0 auto;max-width:700px;width:100%}
+.col-carta-folha{background:#f7f2e8;color:#1b2823;border-radius:3px;padding:clamp(26px,4.4vw,58px);box-shadow:0 26px 60px rgba(0,0,0,.30);overflow:hidden}
+.col-carta-linha{margin:0 0 .58em;font-family:"Snell Roundhand","Apple Chancery","Segoe Script","Bradley Hand",cursive;font-size:clamp(19px,2.05vw,25px);line-height:1.6;letter-spacing:.005em}
+.col-carta-linha:last-of-type{margin-bottom:0}
+.col-carta-assina{margin:1.1em 0 0;text-align:right;font-family:"Snell Roundhand","Apple Chancery","Segoe Script","Bradley Hand",cursive;font-size:clamp(24px,2.7vw,32px);line-height:1}
+.col-carta-folha img{display:block;width:100%;height:auto}
+:root[data-colonia-tema=claro] .col-carta-folha{background:#fffdf7;box-shadow:0 18px 44px rgba(22,36,30,.14);border:1px solid rgba(22,36,30,.07)}
+.col-jornal{max-width:660px;margin:0 auto;display:grid;gap:clamp(32px,4.6vw,58px)}
+.col-post{display:grid;gap:13px}
+.col-post-data{margin:0;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--col-ink-3)}
+.col-post-titulo{margin:0;font-family:var(--ds-font-display);font-weight:400;font-size:clamp(23px,2.5vw,31px);line-height:1.14;letter-spacing:-.02em;max-width:30ch}
+.col-post-texto{margin:0;font-size:clamp(15px,.98vw,16.5px);line-height:1.74;color:var(--col-ink-2);max-width:62ch}
+.col-post + .col-post{border-top:1px solid var(--col-line);padding-top:clamp(32px,4.6vw,58px)}
+@media (max-width:600px){.col-carta-folha{padding:26px 22px}.col-carta-linha{font-size:19px;line-height:1.55}}
