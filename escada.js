@@ -30,8 +30,7 @@
   ];
 
   var CSS = [
-    "#col-escada{max-width:1080px;margin:0 auto;padding:clamp(28px,5vw,56px) clamp(20px,5vw,48px) clamp(24px,4vw,40px);",
-    "border-top:1px solid var(--col-line)}",
+    "#col-escada{border-top:1px solid var(--col-line)}",
     "#col-escada .esc-grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}",
     "#col-escada .esc-card{display:flex;flex-direction:column;gap:12px;padding:20px 20px 22px;",
     "border:1px solid var(--col-line-2);border-radius:16px;background:rgba(242,237,232,.03)}",
@@ -81,6 +80,7 @@
     estilo();
     var sec = document.createElement("section");
     sec.id = "col-escada";
+    sec.className = "col-sec";
     sec.innerHTML = '<div class="esc-grade">' + DEGRAUS.map(card).join("") + "</div>" +
       '<p class="esc-nota">As oito primeiras famílias formam a coorte fundadora: primeiro fim de semana a R$ 4.200 e ' +
       "R$ 1.800 de crédito para a temporada. Condições na conversa. Artefatos (caderno, pote, hoodie) ficam à parte.</p>";

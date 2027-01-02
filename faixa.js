@@ -48,6 +48,25 @@
         '<p class="col-faixa-t">' + f.t + "</p></div>";
     }).join("");
     hero.insertAdjacentElement("afterend", el);
+    ajustarAltura();
+    observarAltura();
+    if (document.fonts && document.fonts.ready) { document.fonts.ready.then(ajustarAltura).catch(function () {}); }
+  }
+
+
+  function ajustarAltura() {
+    var el = document.getElementById("col-faixa");
+    var hero = document.querySelector(".col-hero");
+    if (!el || !hero || hero.classList.contains("col-hero--pagina")) return;
+    var h = el.offsetHeight;
+    if (!h) return;
+    hero.style.minHeight = "calc(100svh - " + h + "px)";
+  }
+
+  function observarAltura() {
+    var el = document.getElementById("col-faixa");
+    if (!el || typeof ResizeObserver === "undefined") return;
+    try { new ResizeObserver(function () { ajustarAltura(); }).observe(el); } catch (e) {}
   }
 
   function reposicionar() {
@@ -86,6 +105,7 @@
     history[k] = wrapped;
   });
   window.addEventListener("popstate", function () { setTimeout(sincronizar, 60); });
+  window.addEventListener("resize", function () { setTimeout(ajustarAltura, 120); });
 
   function iniciar() {
     if (!document.body) return;
