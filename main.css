@@ -174,14 +174,14 @@ html,body{
 @media (min-width:820px){.col-vitrine{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
 
 /* ===== jornal (2027-01-01) ===== */
-.col-jornal{max-width:660px;margin:0;display:grid;gap:clamp(32px,4.6vw,58px)}
+.col-jornal{max-width:660px;margin:0 auto;display:grid;gap:clamp(32px,4.6vw,58px)}
 .col-post{display:grid;gap:13px}
 .col-post-data{margin:0;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--col-ink-3)}
 .col-post-titulo{margin:0;font-family:var(--ds-font-display);font-weight:400;font-size:clamp(23px,2.5vw,31px);line-height:1.14;letter-spacing:-.02em;max-width:30ch}
 .col-post-texto{margin:0;font-size:clamp(15px,.98vw,16.5px);line-height:1.74;color:var(--col-ink-2);max-width:62ch}
 .col-post + .col-post{border-top:1px solid var(--col-line);padding-top:clamp(32px,4.6vw,58px)}
 .col-sec--leitura{padding:clamp(46px,6.4vw,92px) 22px clamp(42px,5.4vw,78px)}
-.col-sec--leitura .col-leitura{max-width:46rem;margin:0;color:inherit}
+.col-sec--leitura .col-leitura{max-width:46rem;margin:0 auto;color:inherit}
 .col-sec--leitura .col-leitura-lede{margin:0 0 clamp(26px,3vw,40px);font-family:var(--ds-font-display);font-weight:400;font-size:clamp(23px,2.6vw,32px);line-height:1.22;letter-spacing:-.022em;text-wrap:balance}
 .col-sec--leitura .col-leitura-p{margin:0 0 1.32em;font-size:clamp(17.5px,1.3vw,19.5px);line-height:1.75;letter-spacing:-.003em}
 .col-sec--leitura .col-leitura-h2{margin:clamp(34px,4vw,52px) 0 clamp(16px,1.8vw,22px);font-family:var(--ds-font-display);font-weight:400;font-size:clamp(20px,1.9vw,24px);line-height:1.24;letter-spacing:-.015em;max-width:none}
