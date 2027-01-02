@@ -5,7 +5,7 @@
   var DEGRAUS = [
     {
       num: "1 · Conhecer",
-      nome: "Dia na colonia",
+      nome: "Um dia na colonia",
       valor: "R$ 900",
       un: "/ família",
       texto: "Um sábado inteiro, sem dormir. Para sentir o lugar, a equipe e o grupo.",
@@ -13,7 +13,7 @@
     },
     {
       num: "2 · Viver",
-      nome: "Fim de semana",
+      nome: "Um fim de semana",
       valor: "R$ 4.800",
       un: "/ família",
       texto: "Sábado 9h a domingo 16h, uma noite, com as famílias da temporada.",
@@ -21,7 +21,7 @@
     },
     {
       num: "3 · Pertencer",
-      nome: "Temporada",
+      nome: "Uma temporada",
       valor: "R$ 17.000",
       un: "/ família",
       texto: "Quatro fins de semana no ano. A família que volta, não a turma que passa.",
@@ -102,6 +102,34 @@
     if (h && /O que custa/.test(h.textContent)) h.textContent = "O que está incluído, o que trazer e como cancelar.";
   }
 
+
+  /* Seções retiradas por decisão do Dan (02/01): "A janela" e "Quem entra". */
+  function esconderSecoes() {
+    document.querySelectorAll(".col-sec").forEach(function (sec) {
+      var k = sec.querySelector(".col-kicker");
+      if (!k) return;
+      var t = k.textContent.trim().toLowerCase();
+      if (t === "a janela" || t === "quem entra") {
+        if (sec.dataset.colOculta) return;
+        sec.dataset.colOculta = "1";
+        sec.style.display = "none";
+      }
+    });
+  }
+
+
+  /* Cancelamento vai depois de "Está incluído" e "Vale trazer". */
+  function moverCancelamento() {
+    var grid = document.querySelector(".col-precos");
+    var sec = grid ? grid.closest("section") : null;
+    if (!sec) return;
+    var pol = sec.querySelector(".col-preco-politica");
+    var cols = sec.querySelector(".col-cols--two");
+    if (!pol || !cols) return;
+    if (pol.previousElementSibling === cols) return;
+    cols.insertAdjacentElement("afterend", pol);
+  }
+
   function remover() {
     var el = document.getElementById("col-escada");
     if (el && el.parentNode) el.parentNode.removeChild(el);
@@ -113,6 +141,8 @@
     if (!ehParte()) { remover(); return; }
     montar();
     ajustarPrecos();
+    esconderSecoes();
+    moverCancelamento();
     var el = document.getElementById("col-escada");
     var cal = document.getElementById("col-cal");
     if (el && cal && el.parentNode === cal.parentNode && el.nextSibling !== cal) {
@@ -139,7 +169,7 @@
     var tentativas = 0;
     var t = setInterval(function () {
       tentativas++;
-      if (ehParte()) { montar(); ajustarPrecos(); }
+      if (ehParte()) { montar(); ajustarPrecos(); esconderSecoes(); moverCancelamento(); }
       if (tentativas > 14) clearInterval(t);
     }, 250);
   }

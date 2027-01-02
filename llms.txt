@@ -8,7 +8,7 @@ A colonia é um lugar de fim de semana, não uma escola e não um hotel. As fam�
 
 - [A ideia](https://colonia.earth/): o que é a colonia e para quem é.
 - [Os dias](https://colonia.earth/dias): como é um fim de semana, atividade por atividade.
-- [Faça parte](https://colonia.earth/parte): famílias fundadoras e programa para escolas, com preços.
+- [Faça parte](https://colonia.earth/parte): a escada de entrada (um dia, um fim de semana, uma temporada), com preços.
 - [Manifesto](https://colonia.earth/manifesto): por que a colonia existe.
 - [Jornal](https://colonia.earth/jornal): textos sobre a colonia.
 - [Termos](https://colonia.earth/termos) e [Privacidade](https://colonia.earth/privacidade).
