@@ -79,10 +79,10 @@
         '<p class="col-fp-body">A inscrição é por família. A gente responde com as datas e as vagas da temporada.</p>' +
         '<label class="col-fp-label" for="col-fp-nome">Nome</label>' +
         '<input class="col-fp-input" id="col-fp-nome" name="nome" type="text" autocomplete="name" placeholder="seu nome">' +
-        '<label class="col-fp-label" for="col-fp-email">E-mail</label>' +
-        '<input class="col-fp-input" id="col-fp-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="voce@email.com">' +
         '<label class="col-fp-label" for="col-fp-zap">WhatsApp</label>' +
         '<input class="col-fp-input" id="col-fp-zap" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 90000-0000">' +
+        '<label class="col-fp-label" for="col-fp-email">E-mail</label>' +
+        '<input class="col-fp-input" id="col-fp-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="voce@email.com">' +
         '<label class="col-fp-label" for="col-fp-criancas">Quantas crianças, e que idades?</label>' +
         '<input class="col-fp-input" id="col-fp-criancas" name="criancas" type="text" placeholder="duas, 4 e 7 anos">' +
         '<p class="col-fp-err" id="col-fp-err" role="alert">Não deu para enviar agora. Tenta de novo, ou entra no grupo.</p>' +
