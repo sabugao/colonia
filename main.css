@@ -198,3 +198,7 @@ html,body{
 .col-sec--leitura .col-leitura-item{gap:11px}
 .col-sec--leitura .col-leitura-num{line-height:1.75}
 }
+
+/* ===== botoes: rotulo visivel no hover e no foco (2027-01-02) ===== */
+.col-cta--topo:hover,.col-cta--topo:focus-visible{color:var(--col-green);border-color:var(--col-cream)}
+.col-hero-acao .col-cta--topo:hover,.col-hero-acao .col-cta--topo:focus-visible{color:var(--col-green);border-color:var(--col-cream)}
